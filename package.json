@@ -1,0 +1,49 @@
+{
+  "name": "magpie-plugin-kemeng",
+  "version": "0.1.0",
+  "description": "可萌中转站（api456.me）供应商插件：浏览器/网页令牌登录自动签到，OpenAI 兼容 /v1",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "files": [
+    "src/index.mjs",
+    "src/client.mjs",
+    "src/models.mjs",
+    "src/browser.mjs",
+    "src/icon.jpg",
+    "scripts/smoke.mjs",
+    "README.md"
+  ],
+  "license": "MIT",
+  "author": "小学徒",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1312989728/magpie-plugin-kemeng.git"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "api456",
+    "kemeng",
+    "new-api",
+    "checkin",
+    "openai-compatible"
+  ],
+  "magpie": {
+    "icon": "src/icon.jpg",
+    "name": "可萌中转站",
+    "summary": {
+      "zh": "可萌中转站（api456.me）：浏览器/网页令牌登录自动签到，自动管理 API Key，OpenAI 兼容 /v1 网关。",
+      "en": "Kemeng (api456.me): browser/token sign-in with automatic daily check-in, auto-managed API key, OpenAI-compatible /v1 gateway."
+    },
+    "maxConcurrency": 4,
+    "options": {
+      "userAgent": ""
+    }
+  }
+}
